@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HashiCorp Vault 도입 입찰 착수 보고 - Executive Summary</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap');
+        /* 넥슨 Lv.1 고딕이 웹폰트로 제공되지 않아, 가장 유사한 Noto Sans KR로 대체합니다. */
+        /* 만약 넥슨 폰트가 PC에 설치되어 있다면 font-family에 '넥슨Lv.1고딕'을 추가할 수 있습니다. */
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .slide {
+            padding: 40px;
+            border-bottom: 1px solid #eee;
+        }
+        .title-slide {
+            text-align: center;
+            background-color: #003366; /* Nexon Brand Color */
+            color: #ffffff;
+            padding: 60px 40px;
+            border-radius: 8px 8px 0 0;
+        }
+        .title-slide h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        .title-slide p {
+            font-size: 1.5em;
+            margin: 10px 0 0 0;
+            color: #ccdeff;
+        }
+        h2 {
+            font-size: 1.8em;
+            color: #003366;
+            border-bottom: 3px solid #00a9e0; /* Nexon Fun Color */
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        strong {
+            color: #0077c8; /* Nexon Brand Color */
+            font-weight: 700;
+        }
+        .highlight {
+            color: #d80027; /* Emphasize color */
+            font-weight: bold;
+        }
+        footer {
+            text-align: right;
+            padding: 20px;
+            font-size: 0.8em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="slide title-slide">
+            <h1>HashiCorp Vault 도입 입찰 착수 보고</h1>
+            <p>Executive Summary</p>
+        </div>
+
+        <div class="slide">
+            <h2>1. 추진 배경 및 필요성</h2>
+            <ul>
+                <li>- **(보안 위협)** 2026년 공통 프로젝트 소스코드에서 API 키 등 <span class="highlight">핵심 민감정보 54건 하드코딩 검출</span> ⇨ 즉각적 조치 필요</li>
+                <li>- **(규제 강화)** ISMS-P 등 강화되는 법규 준수를 위해 현재 관리 방식 개선 시급</li>
+                <li>- **(추진 목표)** Vault 도입을 통한 민감정보 중앙관리 및 하드코딩 근본적 제거</li>
+            </ul>
+        </div>
+
+        <div class="slide">
+            <h2>2. 기술 검증(PoC) 핵심 결과</h2>
+            <ul>
+                <li>- **(기간)** 약 4개월 (2025.11 ~ 2026.02)</li>
+                <li>- **(검증 결과)** 총 19개 항목 중 <strong>17개 '적합', 2개 '조건부 적합'</strong> ⇨ 핵심 요구사항 모두 충족</li>
+                <li>- **(결론)** 주요 적용 영역(Web/API/IaC)에서 <strong>기술 타당성 및 안정성 확보</strong></li>
+            </ul>
+        </div>
+
+        <div class="slide">
+            <h2>3. 주요 리스크 및 필수 보완 조치</h2>
+            <ul>
+                <li>- **절차 공정성 (<span class="highlight">치명</span>)**<br>
+                  <strong>(내용)</strong> PoC 수행 업체의 입찰 참여로 인한 이해충돌<br>
+                  <strong>(조치)</strong> 입찰 배제 또는 예외 사유 및 제3자 검토 확보</li>
+                <li>- **기술/운영 (중요)**<br>
+                  <strong>(내용)</strong> 재해복구(DR) 구성 제외<br>
+                  <strong>(조치)</strong> 수용 가능 RTO/RPO 목표 설정 및 향후 DR 로드맵 문서화</li>
+                <li>- **사업/계약 (중요)**<br>
+                  <strong>(내용)</strong> 가격 위주(80:20) 배점에 따른 품질 저하 우려<br>
+                  <strong>(조치)</strong> 기술 배점 상향 조정 검토</li>
+            </ul>
+        </div>
+
+        <div class="slide">
+            <h2>4. 최종 권고</h2>
+            <ul>
+                <li>- **(조건부 승인)**<br>
+                  사업 타당성은 인정되나, <strong>주요 리스크 해소 방안을 보고서에 명기 후 재상신</strong>하는 것을 조건으로 승인</li>
+                <li>- **(선결 과제)**<br>
+                  <strong>'절차 공정성'</strong> 관련 이해충돌 리스크는 감사 이슈로 비화될 수 있는 <span class="highlight">치명적 결함</span>이므로, 입찰 착수 전 명확한 처리 방침 확정 필수</li>
+            </ul>
+        </div>
+        
+        <footer>
+            &copy; NEXON Korea Corporation All Rights Reserved.
+        </footer>
+    </div>
+</body>
+</html>
